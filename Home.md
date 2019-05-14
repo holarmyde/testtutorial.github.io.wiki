@@ -1,1 +1,1 @@
-![Chart](https://www.draw.io/)
+[[[Chart](https://www.draw.io/)]]
